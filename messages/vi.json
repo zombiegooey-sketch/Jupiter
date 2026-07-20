@@ -1,0 +1,369 @@
+{
+  "Navbar": {
+    "home": "Trang chủ",
+    "products": "Sản phẩm",
+    "services": "Dịch vụ",
+    "about": "Về chúng tôi",
+    "contact": "Liên hệ",
+    "cta": "Đặt lịch tư vấn"
+  },
+  "HomeServices": {
+    "title": "Dịch vụ của chúng tôi",
+    "subtitle": "Giải pháp công nghệ và không gian đột phá.",
+    "description": "Chúng tôi cung cấp các dịch vụ chuyên sâu giúp tối ưu hóa hiệu năng hệ thống của bạn."
+  },
+  "Home": {
+    "Hero": {
+      "badge": "Công ty Giải pháp Công nghệ Sao Mộc",
+      "title": "Đưa doanh nghiệp vào quỹ đạo công nghệ.",
+      "desc": "Đồng hành cùng doanh nghiệp trên hành trình công nghệ, chuyển đổi số và AI.",
+      "ctaExplore": "Khám phá dịch vụ",
+      "ctaStart": "Bắt đầu dự án",
+      "statEngineers": "kỹ sư và chuyên gia",
+      "statHQ": "trụ sở chính",
+      "statHQValue": "Hà Nội",
+      "statCountries": "quốc gia phục vụ"
+    },
+    "Dashboard": {
+      "liveStatus": "Live · 24/7",
+      "headline": "Tổng quan vận hành",
+      "trafficHeading": "Lưu lượng theo giờ",
+      "menu": {
+        "dashboard": "Bảng điều khiển",
+        "clients": "Khách hàng",
+        "integrations": "Tích hợp",
+        "aiAgents": "Trợ lý AI",
+        "reports": "Báo cáo"
+      },
+      "tiles": {
+        "requests": "Số dịch / ngày",
+        "uptime": "Uptime",
+        "latency": "API latency"
+      }
+    },
+    "Clients": {
+      "title": "Khách hàng của chúng tôi"
+    },
+    "Services": {
+      "badge": "Dịch vụ",
+      "title": "Giải pháp công nghệ trọn vòng đời",
+      "items": {
+        "0": { "title": "Tư vấn và Thiết kế kiến trúc", "desc": "Xây dựng bản thiết kế hệ thống tối ưu, bảo mật và sẵn sàng mở rộng." },
+        "1": { "title": "Phát triển phần mềm và Cloud", "desc": "Triển khai ứng dụng cao cấp trên hạ tầng điện toán đám mây hiện đại." },
+        "2": { "title": "Tích hợp AI và Big Data", "desc": "Tối ưu hóa quy trình vận hành bằng các mô hình trí tuệ nhân tạo chuyên sâu." },
+        "3": { "title": "Vận hành và Bảo mật SOC", "desc": "Giám sát 24/7 và bảo vệ an ninh hệ thống trước các hiểm họa số." }
+      }
+    },
+    "About": {
+      "badge": "Về chúng tôi",
+      "title": "Một đội ngũ kỹ thuật, phục vụ con người và vận hành lặng lẽ.",
+      "desc": "Chúng tôi cộng tác xuyên suốt — từ kiến trúc hệ thống đến trải nghiệm sản phẩm — để mỗi dự án ra mắt đạt chất lượng thật.",
+      "facts": {
+        "0": { "label": "Năm hoạt động", "value": "5+ Năm" },
+        "1": { "label": "Dự án hoàn thành", "value": "150+" },
+        "2": { "label": "Sự hài lòng", "value": "98%" },
+        "3": { "label": "Tỷ lệ giữ chân", "value": "95%" }
+      },
+      "capabilities": {
+        "0": { "title": "Hiệu năng mạng", "desc": "Tối ưu đường truyền lõi và băng thông xử lý diện rộng." },
+        "1": { "title": "An ninh tuyệt đối", "desc": "Thiết lập tường lửa đa lớp và hệ thống mã hóa dữ liệu." },
+        "2": { "title": "Hạ tầng linh hoạt", "desc": "Sẵn sàng thích ứng và mở rộng quy mô tự động theo tải thực tế." },
+        "3": { "title": "Hỗ trợ 24/7/365", "desc": "Đội ngũ kỹ sư túc trực xử lý sự cố tức thì trong mọi khung giờ." }
+      }
+    },
+    "Contact": {
+      "title": "Hãy đưa công nghệ vào quỹ đạo",
+      "desc": "Đặt lịch tư vấn 30 phút cùng đội ngũ Sao Mộc.",
+      "cta": "Liên hệ với chúng tôi"
+    }
+  },
+  "Products": {
+    "Header": {
+      "badge": "Sản phẩm và giải pháp cốt lõi",
+      "title": "Danh mục thiết bị và nền tảng triển khai.",
+      "desc": "Hệ thống phân phối kỹ thuật chính hãng, đồng bộ cấu hình sâu cho mạng lõi, máy chủ, lưu trữ và trung tâm giám sát an ninh (SOC)."
+    },
+    "coreSolutions": {
+      "0": {
+        "title": "Hạ tầng mạng HPE Juniper",
+        "summary": "Hạ tầng kiến trúc mạng lõi hiệu năng cao và phân hệ bảo mật nâng cao.",
+        "groups": {
+          "0": {
+            "section": "TƯỜNG LỬA",
+            "items": {
+              "0": "Tường lửa data center hiệu năng cao",
+              "1": "NGFW tích hợp SD-WAN, biểu mẫu 1U",
+              "2": "Thiết bị tường lửa thế hệ mới (Next-Gen)"
+            }
+          },
+          "1": {
+            "section": "THIẾT BỊ CHUYỂN MẠCH VÀ ĐỊNH TUYẾN",
+            "items": {
+              "0": "Chuyển mạch truy cập phân cấp doanh nghiệp",
+              "1": "Chuyển mạch trung tâm dữ liệu mật độ cao",
+              "2": "Định tuyến biên tích hợp nhà cung cấp dịch vụ"
+            }
+          }
+        }
+      },
+      "1": {
+        "title": "Hệ thống Và Ảo hóa",
+        "summary": "Hệ thống máy chủ lưu trữ Flash toàn phần và nền tảng ảo hóa siêu hội tụ.",
+        "groups": {
+          "0": {
+            "section": "MÁY CHỦ VÀ HỆ THỐNG LƯU TRỮ",
+            "items": {
+              "0": "Hệ thống lưu trữ Flash array, độ trễ sub-ms",
+              "1": "Lưu trữ All-Flash cam kết độ sẵn sàng 99.9999%",
+              "2": "Máy chủ điện toán chuyên dụng doanh nghiệp"
+            }
+          },
+          "1": {
+            "section": "ẢO HÓA VÀ TRUNG TÂM DỮ LIỆU",
+            "items": {
+              "0": "Giải pháp kiến trúc hạ tầng siêu hội tụ (HCI)",
+              "1": "Nền tảng ảo hóa máy chủ phân cấp cốt lõi",
+              "2": "Liên kết On-premise và Public Cloud linh hoạt"
+            }
+          }
+        }
+      },
+      "2": {
+        "title": "Bảo mật Và Vận hành",
+        "summary": "Hệ thống kiểm soát đặc quyền, an ninh thiết bị và phân tích sự kiện tập trung.",
+        "groups": {
+          "0": {
+            "section": "TRUY CẬP VÀ KIỂM SOÁT THIẾT BỊ",
+            "items": {
+              "0": "Khám phá và kiểm soát thiết bị toàn diện IoT/OT",
+              "1": "Giám sát sâu và bảo vệ hệ thống chuyên dụng OT/ICS",
+              "2": "Hệ thống quản lý mật khẩu tài khoản đặc quyền",
+              "3": "Kiểm soát truy cập từ xa an toàn cho chuyên gia"
+            }
+          },
+          "1": {
+            "section": "HỆ THỐNG SIEM VÀ VẬN HÀNH AN NINH",
+            "items": {
+              "0": "Thu thập, phân tích và chuẩn hóa dữ liệu Log",
+              "1": "Tự động hóa quy trình phản ứng sự cố an ninh",
+              "2": "Giám sát trạng thái dịch vụ CNTT theo thời gian thực"
+            }
+          }
+        }
+      }
+    },
+    "metrics": {
+      "0": "Dự án hạ tầng đã bàn giao",
+      "1": "Cam kết chỉ số SLA hoạt động",
+      "2": "Thời gian xử lý sự cố khẩn cấp",
+      "3": "Kỹ sư sở hữu chứng chỉ hãng"
+    },
+    "credentials": {
+      "badge": "Tuân thủ và Chứng chỉ ngành",
+      "heading": "Năng lực kỹ thuật định hình hệ thống",
+      "items": {
+        "0": { "title": "Chứng chỉ chính ngạch", "desc": "Đội ngũ chuyên gia sở hữu các chứng chỉ lõi cao cấp: JNCIE, VMware VCP, AWS Solutions Architect, Splunk, CISSP." },
+        "1": { "title": "Môi trường Pre-sales và PoC", "desc": "Hệ thống phòng Lab thực nghiệm đặt tại Hà Nội hỗ trợ dựng giả lập, đánh giá tải và đo kiểm trước khi quyết định đầu tư." },
+        "2": { "title": "Vận hành diện rộng", "desc": "Mạng lưới kỹ sư hỗ trợ hiện diện tại các thành phố trọng điểm, đáp ứng thời gian xử lý hiện trường SLA trong 4 giờ." },
+        "3": { "title": "Giám sát NOC liên tục", "desc": "Trung tâm vận hành mạng hoạt động 24/7, kết nối trực tiếp kho linh kiện phân phối thay thế tại Hà Nội và TP.HCM." }
+      }
+    }
+  },
+  "Services": {
+    "Header": {
+      "badge": "Dịch vụ Kỹ thuật Doanh nghiệp",
+      "title": "Bốn trục lực kéo doanh nghiệp tiến xa.",
+      "desc": "Thiết kế và vận hành giải pháp công nghệ trọn vòng đời — từ tư vấn chiến lược, triển khai đến vận hành liên tục."
+    },
+    "serviceLines": {
+      "0": {
+        "title": "Giải pháp Công nghệ",
+        "desc": "Thiết kế và phát triển nền tảng phần mềm doanh nghiệp — web, ứng dụng nội bộ, hệ thống nghiệp vụ."
+      },
+      "1": {
+        "title": "Chuyển đổi số",
+        "desc": "Lập lộ trình chuyển đổi, số hoá quy trình, kết nối dữ liệu rời rạc và đo lường hiệu quả theo thời gian thực."
+      },
+      "2": {
+        "title": "Dịch vụ AI",
+        "desc": "Triển khai mô hình AI, RAG và tác tử nội bộ trên dữ liệu doanh nghiệp, ưu tiên bảo mật và ROI đo lường được."
+      },
+      "3": {
+        "title": "Tích hợp và Hạ tầng Cloud",
+        "desc": "Kết nối hệ thống cũ và mới, đưa nghiệp vụ lên cloud, vận hành DevOps và đảm bảo an toàn thông tin theo chuẩn quốc tế."
+      },
+      "4": {
+        "title": "Hạ tầng mạng và Bảo mật",
+        "desc": "Tích hợp hệ thống mạng và an ninh cấp doanh nghiệp với thiết bị Juniper Networks, tường lửa thế hệ mới và SD-WAN."
+      },
+      "5": {
+        "title": "Trung tâm dữ liệu hiện đại",
+        "desc": "Hiện đại hoá data center: máy chủ, lưu trữ hiệu năng cao, ảo hoá và hạ tầng siêu hội tụ cho cloud riêng và hybrid."
+      },
+      "6": {
+        "title": "An ninh mạng (SOC)",
+        "desc": "Giám sát, phát hiện và phản ứng sự cố an ninh 24/7 với nền tảng SIEM, kiểm soát thiết bị IoT/OT và quyền đặc quyền."
+      },
+      "7": {
+        "title": "Vận hành và Bảo trì",
+        "desc": "Dịch vụ vận hành uỷ thác (managed services), bảo trì ATM và hệ thống CNTT toàn quốc với SLA cam kết và NOC 24/7."
+      }
+    },
+    "engagements": {
+      "badge": "Mô hình hợp tác",
+      "title": "Bốn cách để cùng nhau bắt đầu",
+      "desc": "Mô hình được thiết kế theo giai đoạn, mức độ rõ ràng của bài toán và khẩu vị rủi ro của khách hàng.",
+      "items": {
+        "0": { "title": "Tư vấn chiến lược", "desc": "Phù hợp khi doanh nghiệp đang định hướng. Đầu ra là roadmap chuyển đổi 12–24 tháng, kiến trúc đích và case kinh doanh.", "meta": "2–6 tuần · Trọn gói" },
+        "1": { "title": "Dự án giá cố định", "desc": "Phù hợp khi phạm vi đã rõ ràng. Cam kết đầu ra, tiến độ và chi phí — chúng tôi chịu rủi ro thực thi.", "meta": "3–9 tháng · Fixed price" },
+        "2": { "title": "Đội chuyên trách", "desc": "Đội kỹ sư đặt riêng cho khách hàng, vận hành theo nhịp scrum của khách hàng. Linh hoạt mở rộng theo nhu cầu.", "meta": "6+ tháng · T&M" },
+        "3": { "title": "Vận hành uỷ thác", "desc": "Sao Mộc vận hành hệ thống thay khách hàng theo SLA. NOC 24/7, bảo trì phần cứng, bản vá an ninh, hỗ trợ end-user.", "meta": "Hợp đồng 12–36 tháng" }
+      }
+    },
+    "Contact": {
+      "title": "Đặt lịch tư vấn cùng Sao Mộc",
+      "desc": "Buổi tư vấn 30 phút cùng đội ngũ Sao Mộc để phác thảo lộ trình phù hợp với doanh nghiệp của bạn.",
+      "cta": "Liên hệ với chúng tôi"
+    }
+  },
+  "About": {
+    "Header": {
+      "badge": "Về chúng tôi",
+      "title": "Một đội ngũ kỹ thuật, đa trọng lực.",
+      "desc": "Kiến trúc sư hệ thống, kỹ sư dữ liệu và nhà thiết kế trải nghiệm cộng tác xuyên suốt — để mỗi dự án ra mắt ở chất lượng sản phẩm thật."
+    },
+    "capabilities": {
+      "0": { "title": "Kiến trúc hệ thống", "desc": "Microservices, event-driven, multi-tenant — quy mô từ startup đến enterprise." },
+      "1": { "title": "Kỹ thuật dữ liệu", "desc": "Data lake, ETL/ELT, real-time analytics và data governance." },
+      "2": { "title": "AI ứng dụng", "desc": "Pipeline LLM, fine-tune, đánh giá và vận hành mô hình trong sản xuất." },
+      "3": { "title": "Trải nghiệm sản phẩm", "desc": "Nghiên cứu, thiết kế hệ thống và xây dựng giao diện cấp doanh nghiệp." }
+    },
+    "techStack": {
+      "title": "Tech stack",
+      "heading": "Công nghệ chúng tôi dùng hằng ngày",
+      "desc": "Chỉ chọn công cụ đã chứng minh trong sản xuất, có cộng đồng đủ lớn và lộ trình hỗ trợ dài hạn.",
+      "groups": {
+        "0": "Ngôn ngữ",
+        "1": "Frontend và Mobile",
+        "2": "Backend và API",
+        "3": "Dữ liệu và AI",
+        "4": "Cloud và DevOps",
+        "5": "Bảo mật và Mạng"
+      }
+    },
+    "certifications": {
+      "title": "Chứng chỉ Và Tuân thủ",
+      "heading": "Chuẩn ngành chúng tôi đáp ứng",
+      "items": {
+        "0": { "title": "AWS Solutions Architect", "meta": "12 kỹ sư" },
+        "1": { "title": "Microsoft Azure Architect", "meta": "8 kỹ sư" },
+        "2": { "title": "Google Cloud Architect", "meta": "6 kỹ sư" },
+        "3": { "title": "JNCIE / JNCIP", "meta": "9 kỹ sư" },
+        "4": { "title": "VMware VCP-DCV", "meta": "11 kỹ sư" },
+        "5": { "title": "Splunk Certified Architect", "meta": "5 kỹ sư" },
+        "6": { "title": "CISSP Và CISM", "meta": "7 kỹ sư" },
+        "7": { "title": "ISO/IEC 27001:2022", "meta": "Đang vận hành" },
+        "8": { "title": "SOC 2 Type II", "meta": "Trên lộ trình 2026" },
+        "9": { "title": "PCI DSS 4.0", "meta": "Hỗ trợ tuân thủ" }
+      }
+    },
+    "teamStats": {
+      "title": "Cấu trúc đội ngũ",
+      "heading": "Một đội đa năng, kéo cùng một quỹ đạo",
+      "desc": "60+ con người, không phòng ban tách biệt — mọi dự án đều có kiến trúc sư, kỹ sư, designer và quản trị dự án trong cùng một nhóm.",
+      "items": {
+        "0": { "title": "Kỹ sư phần mềm", "desc": "Backend, frontend, mobile, full-stack" },
+        "1": { "title": "Kỹ sư hạ tầng", "desc": "DevOps, cloud, mạng và bảo mật" },
+        "2": { "title": "Kỹ sư dữ liệu và AI", "desc": "Data engineering, ML, MLOps" },
+        "3": { "title": "Thiết kế và nghiên cứu", "desc": "Product design, UX research, design systems" },
+        "4": { "title": "Quản trị dự án", "desc": "Delivery managers, scrum masters" },
+        "5": { "title": "Tư vấn và kinh doanh", "desc": "Solution architects, account leads" }
+      }
+    },
+    "processSteps": {
+      "title": "Quy trình vận hành",
+      "heading": "Năm quỹ đạo, một sứ mệnh",
+      "desc": "Mỗi dự án đi qua một quỹ đạo rõ ràng — minh bạch về tiến độ, ngân sách và rủi ro.",
+      "items": {
+        "0": { "title": "Lắng nghe và chẩn đoán", "desc": "Phỏng vấn các bên liên quan, khảo sát hệ thống hiện tại, lập bản đồ rủi ro và cơ hội." },
+        "1": { "title": "Định hình giải pháp", "desc": "Đề xuất kiến trúc, thiết kế UX, lộ trình triển khai và mô hình thương mại minh bạch." },
+        "2": { "title": "Triển khai linh hoạt", "desc": "Lập trình theo chu kỳ ngắn, demo hai tuần một lần, mở mã nguồn cho khách hàng theo dõi." },
+        "3": { "title": "Bàn giao và đào tạo", "desc": "Tài liệu kỹ thuật, hướng dẫn vận hành, đào tạo đội ngũ nội bộ của khách hàng." },
+        "4": { "title": "Đồng hành lâu dài", "desc": "SLA vận hành, giám sát chủ động và lộ trình cải tiến liên tục." }
+      },
+      "clientsTitle": "Khách hàng của chúng tôi"
+    },
+    "Contact": {
+      "title": "Đặt lịch tư vấn cùng Sao Mộc",
+      "desc": "Buổi tư vấn 30 phút cùng đội ngũ Sao Mộc để phác thảo lộ trình phù hợp với doanh nghiệp của bạn.",
+      "cta": "Liên hệ với chúng tôi"
+    }
+  },
+  "Contact": {
+    "Header": {
+      "badge": "Contact Matrix",
+      "title": "Bắt đầu một cuộc trò chuyện.",
+      "desc": "Gửi vài dòng sơ lược về bài toán hệ thống bạn đang gặp — đội ngũ kỹ sư và Solution Architect của Sao Mộc sẽ phản hồi trong vòng 1 ngày làm việc."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Điện thoại",
+      "address": "Địa chỉ",
+      "addressValue": "Tầng 12, Toà nhà Sao Mộc, 88 Đại Cồ Việt, Hai Bà Trưng, Hà Nội"
+    },
+    "form": {
+      "title": "Gửi yêu cầu tư vấn",
+      "subtitle": "Cung cấp thông tin cấu hình và bài toán hạ tầng để nhận giải pháp tối ưu.",
+      "labelName": "Họ và tên",
+      "placeholderName": "Nguyễn Văn A",
+      "labelCompany": "Công ty / Tổ chức",
+      "placeholderCompany": "Công ty TNHH ABC",
+      "labelEmail": "Email công việc",
+      "labelPhone": "Số điện thoại",
+      "labelService": "Quan tâm về dịch vụ",
+      "labelBudget": "Ngân sách dự kiến",
+      "labelNotes": "Mô tả nhu cầu hệ thống",
+      "placeholderNotes": "Bài toán hạ tầng mạng đang gặp, tải trọng kết nối, mốc thời gian triển khai hoặc yêu cầu tuân thủ...",
+      "consent": "Tôi đồng ý cung cấp thông tin hạ tầng sơ bộ để phục vụ mục đích khảo sát và bảo mật dữ liệu theo tiêu chuẩn Zero-Trust.",
+      "submitBtn": "Gửi yêu cầu hệ thống"
+    },
+    "success": {
+      "title": "Yêu cầu đã được ghi nhận",
+      "desc": "Hệ thống đã phân phối thông tin tới phòng kỹ thuật. Đội ngũ Solution Architect sẽ liên hệ lại qua email công việc."
+    },
+    "services": {
+      "0": "Giải pháp công nghệ",
+      "1": "Chuyển đổi số",
+      "2": "AI vàtự động hoá",
+      "3": "Tư vấn kiến trúc hệ thống"
+    },
+    "budgets": {
+      "0": "Dưới 500 triệu",
+      "1": "500 triệu – 1 tỷ",
+      "2": "1 – 3 tỷ",
+      "3": "Trên 3 tỷ"
+    }
+  },
+  "form": {
+    "validation": {
+      "required": "Trường này là bắt buộc.",
+      "invalidEmail": "Địa chỉ email không hợp lệ.",
+      "invalidPhone": "Số điện thoại không hợp lệ."
+    }
+  },
+  "Footer": {
+    "columns": {
+      "contact": "Liên hệ",
+      "office": "Văn phòng",
+      "floor": "Tầng 12, Toà nhà Sao Mộc",
+      "address": "88 Đại Cồ Việt, Hà Nội",
+      "follow": "Theo dõi"
+    },
+    "copyright": "© 2026 Công ty Cổ phần Giải pháp Công nghệ Sao Mộc",
+    "slogan": "Quỹ đạo của đổi mới"
+  },
+  "Logo": {
+    "title": "Sao Mộc",
+    "sub": "Jupiter Solutions"
+  }
+}

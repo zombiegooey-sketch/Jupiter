@@ -1,0 +1,369 @@
+{
+  "Navbar": {
+    "home": "Home",
+    "products": "Products",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "cta": "Book a Consultation"
+  },
+  "HomeServices": {
+    "title": "Our Services",
+    "subtitle": "Breakthrough space and technology solutions.",
+    "description": "We provide specialized services to optimize your system's performance."
+  },
+  "Home": {
+    "Hero": {
+      "badge": "Jupiter Technology Solutions Company",
+      "title": "Bringing businesses into the technological orbit.",
+      "desc": "Accompanying businesses on the journey of technology, digital transformation, and AI.",
+      "ctaExplore": "Explore Services",
+      "ctaStart": "Start Project",
+      "statEngineers": "engineers and experts",
+      "statHQ": "headquarters",
+      "statHQValue": "Hanoi",
+      "statCountries": "countries served"
+    },
+    "Dashboard": {
+      "liveStatus": "Live · 24/7",
+      "headline": "Operational Overview",
+      "trafficHeading": "Hourly Traffic",
+      "menu": {
+        "dashboard": "Dashboard",
+        "clients": "Clients",
+        "integrations": "Integrations",
+        "aiAgents": "AI Agents",
+        "reports": "Reports"
+      },
+      "tiles": {
+        "requests": "Requests / day",
+        "uptime": "Uptime",
+        "latency": "API latency"
+      }
+    },
+    "Clients": {
+      "title": "Our Clients"
+    },
+    "Services": {
+      "badge": "Services",
+      "title": "Full Lifecycle Technology Solutions",
+      "items": {
+        "0": { "title": "Architecture Consulting And Design", "desc": "Building optimized, secure, and scalable system blueprints." },
+        "1": { "title": "Software And Cloud Development", "desc": "Deploying premium applications on modern cloud infrastructure." },
+        "2": { "title": "AI And Big Data Integration", "desc": "Optimizing operational workflows with specialized artificial intelligence models." },
+        "3": { "title": "SOC Operations And Security", "desc": "24/7 monitoring and protecting system security against digital threats." }
+      }
+    },
+    "About": {
+      "badge": "About Us",
+      "title": "A technical team, serving people and operating quietly.",
+      "desc": "We collaborate seamlessly — from system architecture to product experience — to ensure every project launch delivers real quality.",
+      "facts": {
+        "0": { "label": "Years Active", "value": "5+ Years" },
+        "1": { "label": "Completed Projects", "value": "150+" },
+        "2": { "label": "Client Satisfaction", "value": "98%" },
+        "3": { "label": "Retention Rate", "value": "95%" }
+      },
+      "capabilities": {
+        "0": { "title": "Network Performance", "desc": "Optimizing core transmission routes and wide-area processing bandwidth." },
+        "1": { "title": "Absolute Security", "desc": "Setting up multi-layer firewalls and data encryption systems." },
+        "2": { "title": "Flexible Infrastructure", "desc": "Ready to adapt and scale automatically based on real-time loads." },
+        "3": { "title": "24/7/365 Support", "desc": "Engineers on standby to handle incidents instantly at any hour." }
+      }
+    },
+    "Contact": {
+      "title": "Let's bring technology into orbit",
+      "desc": "Book a 30-minute consultation with the Jupiter team.",
+      "cta": "Contact Us"
+    }
+  },
+  "Products": {
+    "Header": {
+      "badge": "Core Products And Solutions",
+      "title": "Equipment Portfolio And Deployment Platforms.",
+      "desc": "Genuine technical distribution system, deeply synchronized configuration for core networks, servers, storage, and Security Operations Center (SOC)."
+    },
+    "coreSolutions": {
+      "0": {
+        "title": "HPE Juniper Networking",
+        "summary": "High-performance core network architecture infrastructure and advanced security subsystems.",
+        "groups": {
+          "0": {
+            "section": "FIREWALLS",
+            "items": {
+              "0": "High-performance data center firewall",
+              "1": "NGFW with integrated SD-WAN, 1U form factor",
+              "2": "Next-Gen firewall appliances"
+            }
+          },
+          "1": {
+            "section": "SWITCHES and ROUTERS",
+            "items": {
+              "0": "Enterprise-grade hierarchical access switching",
+              "1": "High-density data center switching",
+              "2": "Service provider integrated edge routing"
+            }
+          }
+        }
+      },
+      "1": {
+        "title": "Systems And Virtualization",
+        "summary": "All-Flash storage server systems and hyper-converged virtualization platforms.",
+        "groups": {
+          "0": {
+            "section": "STORAGE And SERVERS",
+            "items": {
+              "0": "Flash array storage system, sub-ms latency",
+              "1": "All-Flash storage with guaranteed 99.9999% availability",
+              "2": "Enterprise dedicated computing servers"
+            }
+          },
+          "1": {
+            "section": "VIRTUALIZATION And DC",
+            "items": {
+              "0": "Hyper-converged infrastructure (HCI) solutions",
+              "1": "Core hierarchical server virtualization platform",
+              "2": "Flexible On-premise and Public Cloud integration"
+            }
+          }
+        }
+      },
+      "2": {
+        "title": "Security And Operations",
+        "summary": "Comprehensive privileged access control, device security, and centralized log analytics.",
+        "groups": {
+          "0": {
+            "section": "ACCESS And DEVICES",
+            "items": {
+              "0": "Comprehensive IoT/OT device visibility and control",
+              "1": "Deep monitoring and protection for dedicated OT/ICS systems",
+              "2": "Privileged account password management system",
+              "3": "Secure remote access control for experts"
+            }
+          },
+          "1": {
+            "section": "SIEM And OPERATIONS",
+            "items": {
+              "0": "Log data collection, analysis, and normalization",
+              "1": "Automated security incident response workflow",
+              "2": "Real-time IT service health monitoring"
+            }
+          }
+        }
+      }
+    },
+    "metrics": {
+      "0": "Infrastructure projects delivered",
+      "1": "Committed operational SLA index",
+      "2": "Emergency incident response time",
+      "3": "Engineers holding vendor certifications"
+    },
+    "credentials": {
+      "badge": "Compliance and Credentials",
+      "heading": "Technical Capabilities Shaping Systems",
+      "items": {
+        "0": { "title": "Official Certifications", "desc": "Expert team holding core advanced certifications: JNCIE, VMware VCP, AWS Solutions Architect, Splunk, CISSP." },
+        "1": { "title": "Pre-sales and PoC Environment", "desc": "Experimental Lab system located in Hanoi supporting simulation setup, load evaluation, and testing before investment decisions." },
+        "2": { "title": "Wide-area Operations", "desc": "Support engineer network present in key cities, meeting the 4-hour on-site SLA response time." },
+        "3": { "title": "Continuous NOC Monitoring", "desc": "Network Operations Center operating 24/7, directly linked to distributed spare parts warehouses in Hanoi and HCMC." }
+      }
+    }
+  },
+  "Services": {
+    "Header": {
+      "badge": "Enterprise Engineering Services",
+      "title": "Four traction axes driving enterprise forward.",
+      "desc": "Designing and operating full-lifecycle technology solutions — from strategic consulting and deployment to continuous operations."
+    },
+    "serviceLines": {
+      "0": {
+        "title": "Technology Solutions",
+        "desc": "Designing and developing enterprise software platforms — web, internal applications, and core business systems."
+      },
+      "1": {
+        "title": "Digital Transformation",
+        "desc": "Establishing transformation roadmaps, digitizing processes, unifying fragmented data, and measuring real-time efficiency."
+      },
+      "2": {
+        "title": "AI Services",
+        "desc": "Deploying internal AI models, RAG, and intelligent agents on enterprise data, prioritizing security and measurable ROI."
+      },
+      "3": {
+        "title": "Integration and Cloud Infrastructure",
+        "desc": "Connecting legacy and modern systems, migrating operations to the cloud, executing DevOps, and ensuring data security to international standards."
+      },
+      "4": {
+        "title": "Network Infrastructure and Security",
+        "desc": "Integrating enterprise-grade networking and security systems with Juniper Networks equipment, next-gen firewalls, and SD-WAN."
+      },
+      "5": {
+        "title": "Modern Data Centers",
+        "desc": "Modernizing data centers: high-performance servers, storage, virtualization, and hyper-converged infrastructure for private and hybrid clouds."
+      },
+      "6": {
+        "title": "Cybersecurity (SOC)",
+        "desc": "24/7 monitoring, detection, and security incident response powered by SIEM platforms, IoT/OT device control, and privileged access management."
+      },
+      "7": {
+        "title": "Operations and Maintenance",
+        "desc": "Managed services, nationwide ATM and IT system maintenance backed by committed SLAs and a 24/7 NOC."
+      }
+    },
+    "engagements": {
+      "badge": "Engagement Models",
+      "title": "Four ways to get started together",
+      "desc": "Models are designed based on project phase, problem clarity, and the client's risk appetite.",
+      "items": {
+        "0": { "title": "Strategic Consulting", "desc": "Ideal for enterprises seeking direction. Deliverables include a 12–24 month transformation roadmap, target architecture, and business cases.", "meta": "2–6 weeks · Fixed Package" },
+        "1": { "title": "Fixed-Price Projects", "desc": "Ideal when the scope is clearly defined. Committed deliverables, timeline, and budget — we carry the execution risk.", "meta": "3–9 months · Fixed price" },
+        "2": { "title": "Dedicated Team", "desc": "A custom-allocated engineering team operating within your Scrum rhythm. Highly scalable based on demand.", "meta": "6+ months · T&M" },
+        "3": { "title": "Managed Operations", "desc": "Jupiter operates your systems on your behalf backed by SLAs. 24/7 NOC, hardware maintenance, security patching, and end-user support.", "meta": "12–36 month contracts" }
+      }
+    },
+    "Contact": {
+      "title": "Book a Consultation with Jupiter",
+      "desc": "A 30-minute consultation with the Jupiter team to map out a roadmap tailored to your enterprise.",
+      "cta": "Contact Us"
+    }
+  },
+  "About": {
+    "Header": {
+      "badge": "About Us",
+      "title": "A technical team, multi-gravitational.",
+      "desc": "System architects, data engineers, and experience designers collaborating seamlessly — so every project launches at true product quality."
+    },
+    "capabilities": {
+      "0": { "title": "System Architecture", "desc": "Microservices, event-driven, multi-tenant — scaling from startups to enterprises." },
+      "1": { "title": "Data Engineering", "desc": "Data lake, ETL/ELT, real-time analytics, and data governance." },
+      "2": { "title": "Applied AI", "desc": "LLM pipelines, fine-tuning, evaluation, and operationalizing models in production." },
+      "3": { "title": "Product Experience", "desc": "Research, systems design, and building enterprise-grade interfaces." }
+    },
+    "techStack": {
+      "title": "Tech stack",
+      "heading": "Technologies We Use Daily",
+      "desc": "Only selecting tools proven in production, with a sufficiently large community and long-term support roadmap.",
+      "groups": {
+        "0": "Languages",
+        "1": "Frontend and Mobile",
+        "2": "Backend and API",
+        "3": "Data and AI",
+        "4": "Cloud and DevOps",
+        "5": "Security and Network"
+      }
+    },
+    "certifications": {
+      "title": "Certifications and Compliance",
+      "heading": "Industry Standards We Meet",
+      "items": {
+        "0": { "title": "AWS Solutions Architect", "meta": "12 engineers" },
+        "1": { "title": "Microsoft Azure Architect", "meta": "8 engineers" },
+        "2": { "title": "Google Cloud Architect", "meta": "6 engineers" },
+        "3": { "title": "JNCIE / JNCIP", "meta": "9 engineers" },
+        "4": { "title": "VMware VCP-DCV", "meta": "11 engineers" },
+        "5": { "title": "Splunk Certified Architect", "meta": "5 engineers" },
+        "6": { "title": "CISSP and CISM", "meta": "7 engineers" },
+        "7": { "title": "ISO/IEC 27001:2022", "meta": "Operational" },
+        "8": { "title": "SOC 2 Type II", "meta": "On 2026 Roadmap" },
+        "9": { "title": "PCI DSS 4.0", "meta": "Compliance Support" }
+      }
+    },
+    "teamStats": {
+      "title": "Team Structure",
+      "heading": "A multi-functional team, pulling on the same orbit",
+      "desc": "60+ people, no isolated departments — every project has architects, engineers, designers, and project managers in the same group.",
+      "items": {
+        "0": { "title": "Software Engineers", "desc": "Backend, frontend, mobile, full-stack" },
+        "1": { "title": "Infrastructure Engineers", "desc": "DevOps, cloud, networking, and security" },
+        "2": { "title": "Data and AI Engineers", "desc": "Data engineering, ML, MLOps" },
+        "3": { "title": "Designers and Researchers", "desc": "Product design, UX research, design systems" },
+        "4": { "title": "Project Management", "desc": "Delivery managers, scrum masters" },
+        "5": { "title": "Consulting and Business", "desc": "Solution architects, account leads" }
+              }
+    },
+    "processSteps": {
+      "title": "Operational Process",
+      "heading": "Five Orbits, One Mission",
+      "desc": "Each project traverses a clear orbit — transparent in progress, budget, and risks.",
+      "items": {
+        "0": { "title": "Listen and Diagnose", "desc": "Interviewing stakeholders, surveying current systems, mapping risks and opportunities." },
+        "1": { "title": "Shaping Solutions", "desc": "Proposing architecture, UX design, deployment roadmap, and transparent commercial models." },
+        "2": { "title": "Agile Implementation", "desc": "Short-cycle programming, bi-weekly demos, opening source code for client tracking." },
+        "3": { "title": "Handover and Training", "desc": "Technical documentation, operational guides, training the client's internal team." },
+        "4": { "title": "Long-term Companion", "desc": "Operational SLA, proactive monitoring, and a continuous improvement roadmap." }
+      },
+      "clientsTitle": "Our Clients"
+    },
+    "Contact": {
+      "title": "Book a Consultation with Jupiter",
+      "desc": "A 30-minute consultation with the Jupiter team to outline a roadmap suitable for your business.",
+      "cta": "Contact Us"
+    }
+  },
+  "Contact": {
+    "Header": {
+      "badge": "Contact Matrix",
+      "title": "Start a conversation.",
+      "desc": "Send a brief overview of the system challenges you are facing — Jupiter's engineers and Solution Architects will respond within 1 business day."
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "addressValue": "12th Floor, Jupiter Building, 88 Dai Co Viet, Hai Ba Trung, Hanoi"
+    },
+    "form": {
+      "title": "Submit a Consultation Request",
+      "subtitle": "Provide configuration details and infrastructure requirements to receive optimized solutions.",
+      "labelName": "Full Name",
+      "placeholderName": "John Doe",
+      "labelCompany": "Company / Organization",
+      "placeholderCompany": "ABC Company LLC",
+      "labelEmail": "Work Email",
+      "labelPhone": "Phone Number",
+      "labelService": "Service of Interest",
+      "labelBudget": "Estimated Budget",
+      "labelNotes": "System Requirements Description",
+      "placeholderNotes": "Core network issues, connection load, deployment timeline, or compliance requirements...",
+      "consent": "I agree to provide preliminary infrastructure information for survey purposes and data security under Zero-Trust standards.",
+      "submitBtn": "Submit System Request"
+    },
+    "success": {
+      "title": "Request Successfully Recorded",
+      "desc": "The system has dispatched your information to the engineering department. Our Solution Architects will reach out via your work email."
+    },
+    "services": {
+      "0": "Technology Solutions",
+      "1": "Digital Transformation",
+      "2": "AI and Automation",
+      "3": "System Architecture Consulting"
+    },
+    "budgets": {
+      "0": "Under 500M VND",
+      "1": "500M – 1B VND",
+      "2": "1 – 3B VND",
+      "3": "Over 3B VND"
+    }
+  },
+  "form": {
+    "validation": {
+      "required": "This field is required.",
+      "invalidEmail": "Please enter a valid email address.",
+      "invalidPhone": "Please enter a valid phone number."
+    }
+  },
+  "Footer": {
+    "columns": {
+      "contact": "Contact",
+      "office": "Office",
+      "floor": "12th Floor, Jupiter Tower",
+      "address": "88 Dai Co Viet, Hanoi",
+      "follow": "Follow Us"
+    },
+    "copyright": "© 2026 Jupiter Technology Solutions Joint Stock Company",
+    "slogan": "The orbit of innovation"
+  },
+  "Logo": {
+    "title": "Jupiter",
+    "sub": "Solutions"
+  }
+}
